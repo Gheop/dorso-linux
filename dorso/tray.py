@@ -8,12 +8,11 @@ from __future__ import annotations
 
 import logging
 import tempfile
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable
-
-from PIL import Image, ImageDraw
 
 import gi
+from PIL import Image, ImageDraw
 
 from dorso.i18n import _
 
